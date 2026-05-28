@@ -11,7 +11,7 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or# MediBook – Healthcare Appointment Booking Platform
+# or# MediBook – The Healthcare Appointment Booking Platform
 
 MediBook is a full-stack healthcare appointment booking web application developed for the ISYS2101 – Software Engineering Project Management course.
 
